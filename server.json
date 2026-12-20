@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kaicex/tentek-maps",
+  "title": "Tentek Maps",
+  "description": "Find businesses in 2GIS and Yandex Maps. Requires paired Tentek browser extensions.",
+  "version": "0.1.0",
+  "websiteUrl": "https://parser2gis.ru/mcp",
+  "repository": {
+    "url": "https://github.com/kaicex/tentek-maps",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/kaicex/tentek-maps/releases/download/v0.1.0/tentek-maps.mcpb",
+      "fileSha256": "6ef3ffb3020057ae5f83d284df0a2bec2e58c6678933d3d145d3e0a180a2a3f5",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
