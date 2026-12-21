@@ -1,4 +1,6 @@
 # Tentek Maps · 2GIS and Yandex Maps MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kaicex-tentek-maps-e66320f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kaicex-tentek-maps-e66320f5)
+
 
 Локальный MCP-сервер для 2ГИС и Яндекс Карт. Попросите Claude или Codex найти компании в выбранном городе, объединить результаты и сохранить Excel или CSV.
 
